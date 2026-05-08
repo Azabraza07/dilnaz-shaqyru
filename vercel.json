@@ -1,0 +1,11 @@
+{
+  "buildCommand": "",
+  "outputDirectory": ".",
+  "cleanUrls": true,
+  "crons": [
+    {
+      "path": "/api/keepalive",
+      "schedule": "0 3 */3 * *"
+    }
+  ]
+}

@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="kk" class="no-scroll">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Дильназдың ұзату тойына шақыру</title>
+  <meta name="description" content="Дильназдың қыз ұзату тойына шақыру. 14 тамыз 2026 ж, 19:00. Орал қаласы, Нарын мейрамханасы.">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Great+Vibes&display=swap">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Great+Vibes&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+  <noscript><link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Great+Vibes&display=swap" rel="stylesheet"></noscript>
+  <link rel="preload" as="image" href="images/photo1.webp">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Splash Screen -->
+  <div class="splash" id="splash">
+    <div class="splash-content">
+      <p class="splash-subtitle">Қыз ұзату тойына</p>
+      <h1 class="splash-title">Шақыру</h1>
+      <div class="splash-line"></div>
+      <button class="splash-btn" id="splash-btn">Ашу</button>
+    </div>
+  </div>
+
+  <!-- 1. Hero -->
+  <section class="hero" id="hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="hero-subtitle">Қыз ұзату</p>
+      <h1 class="hero-title">Дильназ</h1>
+      <div class="hero-line"></div>
+    </div>
+    <div class="scroll-indicator">
+      <span></span>
+    </div>
+  </section>
+
+  <!-- 2. Текст приглашения -->
+  <section class="invitation" id="invitation">
+    <div class="invitation-photo fade-in">
+      <img src="images/photo2.webp" alt="Дильназ" loading="lazy">
+    </div>
+    <h2 class="invitation-name fade-in-right">Дильназдың</h2>
+    <div class="decorative-line fade-in"></div>
+    <p class="invitation-text fade-in-left">
+      Құрметті ағайын-туыс, бауырлар, нағашылар, жиен-бөлелер, құда-жекжат, құрбы-құрдас, дос-жарандар, әріптестер, көршілер!
+    </p>
+    <p class="invitation-text fade-in-right">
+      Сіздерді берекелі шаңырақта бойжеткен қызымыз <strong>Дильназдың</strong> ұзату тойына арналған салтанатты ақ дастарханымыздың қадірлі қонағы болуға шақырамыз!
+    </p>
+  </section>
+
+  <!-- 3. Декоративное фото -->
+  <section class="decorative-photo">
+    <div class="decorative-photo-wrapper fade-in">
+      <img src="images/photo5.webp" alt="Дильназ" loading="lazy">
+    </div>
+  </section>
+
+  <!-- 4. Дата и календарь -->
+  <section class="date-section" id="date">
+    <h2 class="section-title fade-in-right">Той салтанаты:</h2>
+    <div class="decorative-line fade-in"></div>
+    <div class="date-display">
+      <div class="date-number zoom-in">14</div>
+      <div class="date-month fade-in-left">тамыз</div>
+      <div class="date-year fade-in-right">2026 ж</div>
+      <div class="date-time fade-in">сағат 19:00-де</div>
+    </div>
+    <div class="calendar zoom-in">
+      <div class="calendar-header">Тамыз 2026</div>
+      <div class="calendar-weekdays">
+        <span>Дс</span><span>Сс</span><span>Ср</span><span>Бс</span><span>Жм</span><span>Сн</span><span>Жк</span>
+      </div>
+      <div class="calendar-days">
+        <!-- Август 2026: 1 августа — суббота (Сн) -->
+        <span></span><span></span><span></span><span></span><span></span><span>1</span><span>2</span>
+        <span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span>
+        <span>10</span><span>11</span><span>12</span><span>13</span><span class="active">14</span><span>15</span><span>16</span>
+        <span>17</span><span>18</span><span>19</span><span>20</span><span>21</span><span>22</span><span>23</span>
+        <span>24</span><span>25</span><span>26</span><span>27</span><span>28</span><span>29</span><span>30</span>
+        <span>31</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. Расписание -->
+  <section class="schedule" id="schedule">
+    <h2 class="section-title fade-in">Іс-шара бағдарламасы</h2>
+    <div class="decorative-line fade-in"></div>
+    <div class="schedule-items">
+      <div class="schedule-item fade-in">
+        <div class="schedule-photo">
+          <img src="images/photo3.webp" alt="" loading="lazy">
+        </div>
+        <div class="schedule-time">18:00</div>
+        <div class="schedule-desc">Қонақтардың жиналуы</div>
+      </div>
+      <div class="schedule-item fade-in">
+        <div class="schedule-photo">
+          <img src="images/photo5.webp" alt="" loading="lazy">
+        </div>
+        <div class="schedule-time">18:30</div>
+        <div class="schedule-desc">Фотосессия</div>
+      </div>
+      <div class="schedule-item fade-in">
+        <div class="schedule-photo">
+          <img src="images/photo7.webp" alt="" loading="lazy">
+        </div>
+        <div class="schedule-time">19:00</div>
+        <div class="schedule-desc">Тойдың ашылу салтанаты</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. Локация -->
+  <section class="location" id="location">
+    <div class="location-icon fade-in">
+      <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#533E04" stroke-width="1.5">
+        <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/>
+        <circle cx="12" cy="9" r="2.5"/>
+      </svg>
+    </div>
+    <h2 class="section-title fade-in-right">Мекен-жай</h2>
+    <div class="decorative-line fade-in"></div>
+    <p class="location-text fade-in-left">Орал қаласы</p>
+    <p class="location-venue fade-in-right">«Нарын» мейрамханасы</p>
+    <a href="https://2gis.kz/uralsk/geo/70000001032270093" target="_blank" rel="noopener" class="location-btn fade-in">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/>
+        <circle cx="12" cy="9" r="2.5"/>
+      </svg>
+      Картаны ашу
+    </a>
+  </section>
+
+  <!-- 7. Параллакс -->
+  <section class="parallax" id="parallax">
+    <div class="parallax-overlay"></div>
+  </section>
+
+  <!-- 8. Той иелері -->
+  <section class="hosts" id="hosts">
+    <h2 class="section-title fade-in">Той иелері</h2>
+    <div class="decorative-line fade-in"></div>
+    <div class="hosts-names zoom-in">
+      <span>Медет</span>
+      <span class="hosts-separator">&</span>
+      <span>Эльмира</span>
+    </div>
+    <div class="hosts-photo fade-in">
+      <img src="images/photo6.webp" alt="" loading="lazy">
+    </div>
+  </section>
+
+  <!-- 9. Таймер -->
+  <section class="countdown" id="countdown">
+    <div class="countdown-overlay"></div>
+    <div class="countdown-content">
+      <h2 class="countdown-title fade-in">Той салтанатына дейін:</h2>
+      <div class="countdown-timer fade-in">
+        <div class="countdown-block">
+          <div class="countdown-number" id="days">0</div>
+          <div class="countdown-label">Күн</div>
+        </div>
+        <div class="countdown-block">
+          <div class="countdown-number" id="hours">0</div>
+          <div class="countdown-label">Сағат</div>
+        </div>
+        <div class="countdown-block">
+          <div class="countdown-number" id="minutes">0</div>
+          <div class="countdown-label">Минут</div>
+        </div>
+        <div class="countdown-block">
+          <div class="countdown-number" id="seconds">0</div>
+          <div class="countdown-label">Секунд</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 10. Обращение к гостям -->
+  <section class="guest-message" id="guest-message">
+    <div class="guest-photo fade-in">
+      <img src="images/photo7.webp" alt="Дильназ" loading="lazy">
+    </div>
+    <p class="guest-text fade-in-right">Тойымыздың қадірлі қонағы болыңыздар!</p>
+    <div class="decorative-line fade-in"></div>
+    <p class="guest-address fade-in-left">Орал қаласы, «Нарын» мейрамханасы</p>
+    <p class="guest-date fade-in">14 тамыз 2026 ж, сағат 19:00</p>
+  </section>
+
+  <!-- 11. RSVP Форма -->
+  <section class="rsvp" id="rsvp">
+    <h2 class="section-title fade-in">Қатысуыңызды растаңыз</h2>
+    <div class="decorative-line fade-in"></div>
+    <form class="rsvp-form fade-in" id="rsvp-form">
+      <div class="form-group">
+        <label for="guest-name">Есіміңіз</label>
+        <input type="text" id="guest-name" name="name" placeholder="Есіміңізді жазыңыз" required>
+      </div>
+      <div class="form-group">
+        <label>Қатысасыз ба?</label>
+        <div class="radio-group">
+          <label class="radio-label">
+            <input type="radio" name="attendance" value="yes" required>
+            <span class="radio-custom"></span>
+            Әрине келемін
+          </label>
+          <label class="radio-label">
+            <input type="radio" name="attendance" value="no">
+            <span class="radio-custom"></span>
+            Өкінішке орай бара алмаймын
+          </label>
+        </div>
+      </div>
+      <div class="form-group">
+        <label for="wishes">Ізгі тілек қалдырсаңыз</label>
+        <textarea id="wishes" name="wishes" placeholder="Тілегіңізді жазыңыз..." rows="4"></textarea>
+      </div>
+      <button type="submit" class="rsvp-btn">Жауапты жіберемін</button>
+    </form>
+    <div class="rsvp-toast" id="rsvp-toast">
+      <p>Рахмет! Жауабыңыз қабылданды ❤️</p>
+      <button class="rsvp-edit-btn" id="rsvp-edit-btn">Жауапты өзгерту</button>
+    </div>
+  </section>
+
+  <!-- 12. Футер -->
+  <footer class="footer">
+    <p>Сүйіспеншілікпен, қыз жағы</p>
+    <p class="footer-year">2026</p>
+  </footer>
+
+  <!-- Music Player -->
+  <audio id="bg-music" loop preload="none">
+    <source src="images/araat-bildina-baala.mp3" type="audio/mpeg">
+  </audio>
+  <button class="music-toggle" id="music-toggle" aria-label="Музыканы қосу/өшіру">
+    <svg class="music-icon music-on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+      <path d="M9 18V5l12-2v13"/>
+      <circle cx="6" cy="18" r="3"/>
+      <circle cx="18" cy="16" r="3"/>
+    </svg>
+    <svg class="music-icon music-off" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+      <path d="M9 18V5l12-2v13"/>
+      <circle cx="6" cy="18" r="3"/>
+      <circle cx="18" cy="16" r="3"/>
+      <line x1="1" y1="1" x2="23" y2="23" stroke-width="2"/>
+    </svg>
+  </button>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

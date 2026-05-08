@@ -1,0 +1,7 @@
+.claude
+.idea
+.playwright-mcp
+playwright-profile
+screenshots
+site-full-page.png
+*.md

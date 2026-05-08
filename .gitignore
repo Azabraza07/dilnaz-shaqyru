@@ -1,0 +1,7 @@
+.vercel
+.DS_Store
+screenshots/
+playwright-profile/
+.playwright-mcp/
+site-full-page.png
+.idea/
